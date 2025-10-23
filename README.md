@@ -1,1 +1,1 @@
-# dise-o-grafico-hotel-html
+# diseño-grafico-hotel-html
